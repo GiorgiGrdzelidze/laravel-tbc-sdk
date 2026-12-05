@@ -25,7 +25,6 @@ use GiorgiGrdzelidze\TbcSdk\Transfers\Endpoints\SingleTransfersEndpoint;
 use GiorgiGrdzelidze\TbcSdk\Transfers\Enums\TransferType;
 use GuzzleHttp\Exception\ConnectException;
 use GuzzleHttp\Exception\RequestException as GuzzleRequestException;
-use GuzzleHttp\Exception\ResponseTransferException;
 use GuzzleHttp\Exception\TransferException;
 use GuzzleHttp\Promise\Create;
 use GuzzleHttp\Psr7\FnStream;
@@ -76,11 +75,20 @@ final class TransportFailureTest extends TestCase
     {
         $message = 'cURL error 18: transfer closed with outstanding read data remaining';
 
-        if (class_exists(ResponseTransferException::class)) {
-            return new ResponseTransferException($message, $request->toPsrRequest(), $response);
-        }
+        // Guzzle 8 has a class of its own for an answer cut short; Guzzle 7 throws its RequestException
+        $cutShort = 'GuzzleHttp\\Exception\\ResponseTransferException';
 
-        return (new \ReflectionClass(GuzzleRequestException::class))->newInstance($message, $request->toPsrRequest(), $response);
+        return self::raise(class_exists($cutShort) ? $cutShort : GuzzleRequestException::class, $message, $request->toPsrRequest(), $response);
+    }
+
+    /**
+     * An exception whose constructor differs between the Guzzle versions the SDK runs on.
+     */
+    private static function raise(string $class, mixed ...$arguments): \Throwable
+    {
+        $exception = new $class(...$arguments);
+
+        return $exception instanceof \Throwable ? $exception : throw new \LogicException($class.' cannot be thrown');
     }
 
     private static function transfer(Request $request): \Throwable
