@@ -1,0 +1,12 @@
+{
+    "type": "/error-codes#ValidationError",
+    "title": "INCORRECT_INPUT_DATA",
+    "status": 400,
+    "code": "ValidationError",
+    "traceId": "00-e3ef7ef4921af4ba1ae82a47d858cb91-7c64ae632f372acf-01",
+    "errors": {
+        "PageSize": [
+            "PageSize must be between 0 and 700."
+        ]
+    }
+}

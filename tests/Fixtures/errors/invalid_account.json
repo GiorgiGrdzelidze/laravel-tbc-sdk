@@ -1,0 +1,8 @@
+{
+    "type": "/error-codes#DomainError",
+    "title": "INVALID_ACCOUNT",
+    "status": 400,
+    "detail": "No account with number GE29TB1234567890123456 and currency code GEL found.",
+    "code": "DomainError",
+    "traceId": "00-fff3ca7a96741a2e2ddbc5d97ad7a3c0-0f3cb5edd8663fc7-01"
+}

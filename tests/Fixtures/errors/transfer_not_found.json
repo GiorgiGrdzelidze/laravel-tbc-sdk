@@ -1,0 +1,9 @@
+{
+    "type": "/error-codes#ObjectNotFound",
+    "title": "Requested object was not found",
+    "code": "ObjectNotFound",
+    "status": 404,
+    "traceId": "00-0af7651916cd43dd8448eb211c80319c-b7ad6b7169203331-01",
+    "objectType": "Transfer",
+    "objectId": "184729"
+}

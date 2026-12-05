@@ -1,0 +1,21 @@
+{
+    "succeeded": [
+        {
+            "position": 1,
+            "transferId": 19802
+        },
+        {
+            "position": 2,
+            "transferId": 19803
+        },
+        {
+            "position": 3,
+            "transferId": 19804
+        },
+        {
+            "position": 4,
+            "transferId": 19805
+        }
+    ],
+    "failed": []
+}

@@ -1,0 +1,10 @@
+parameters:
+    level: 8
+    paths:
+        - tests
+    scanDirectories:
+        - src
+    tmpDir: .phpstan.cache/tests
+    treatPhpDocTypesAsCertain: false
+    parallel:
+        maximumNumberOfProcesses: 1

@@ -1,0 +1,26 @@
+{
+    "singleTransferOrders": [
+        {
+            "transferType": "TransferToOtherBankNationalCurrency",
+            "transferExternalId": "12345",
+            "documentNumber": 10002,
+            "position": 1,
+            "debitAccount": {
+                "accountNumber": "GE29TB7777777777777777",
+                "accountCurrencyCode": "GEL"
+            },
+            "amount": {
+                "amount": 100,
+                "currency": "GEL"
+            },
+            "description": "National currency transfer",
+            "additionalDescription": "Test transfer to other bank",
+            "creditAccount": {
+                "accountNumber": "GE90BG0000000589021505",
+                "accountCurrencyCode": "GEL"
+            },
+            "beneficiaryName": "Test Beneficiary",
+            "beneficiaryTaxCode": "12345678901"
+        }
+    ]
+}

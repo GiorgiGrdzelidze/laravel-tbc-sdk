@@ -1,0 +1,8 @@
+{
+    "type": "/error-codes#DUPLICATED_SINGLE_TRANSFER_REQUEST",
+    "title": "Duplicated Single Transfer Request",
+    "status": 400,
+    "detail": "Duplicated Single Transfer Request",
+    "code": "DUPLICATED_SINGLE_TRANSFER_REQUEST",
+    "traceId": "00-b450c0c29009389e751e5b4d54c9-dc7dd6bc42abfa20-01"
+}

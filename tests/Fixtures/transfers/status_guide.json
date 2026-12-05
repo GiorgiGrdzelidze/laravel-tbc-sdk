@@ -1,0 +1,15 @@
+{
+    "status": "Completed",
+    "singleTransferData": {
+        "position": 1,
+        "transferId": "502341",
+        "transferStatus": "Completed"
+    },
+    "batchTransferData": [
+        {
+            "position": 1,
+            "transferId": "502341",
+            "transferStatus": "Completed"
+        }
+    ]
+}

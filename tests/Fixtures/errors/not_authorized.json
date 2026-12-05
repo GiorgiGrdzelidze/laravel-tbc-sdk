@@ -1,0 +1,8 @@
+{
+    "type": "/error-codes#ForbiddenError",
+    "title": "NOT_AUTHORIZED",
+    "status": 403,
+    "detail": "The client is not authorized to perform this operation.",
+    "code": "ForbiddenError",
+    "traceId": "00-98216c1f7395a45eb2d8b39cebf0c-6d0b0c6861-01"
+}

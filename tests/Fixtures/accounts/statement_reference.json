@@ -1,0 +1,10 @@
+{
+    "openingDate": "2026-04-01T00:00:00+04:00",
+    "openingBalance": 1500.25,
+    "closingDate": "2026-04-22T00:00:00+04:00",
+    "closingBalance": 1750.1,
+    "creditSum": 720.55,
+    "debitSum": 470.7,
+    "currency": "GEL",
+    "accountNumber": "GE29TB1234567890123456"
+}

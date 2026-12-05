@@ -1,0 +1,51 @@
+{
+    "transactions": [
+        {
+            "movementId": "000078452136.1",
+            "paymentId": "REF-2026-78452136",
+            "externalPaymentId": "78452136",
+            "amount": 250,
+            "currency": "GEL",
+            "purpose": "Payment for services",
+            "isDebit": true,
+            "customerAccountInfo": {
+                "accountName": "Main Account",
+                "accountIban": "GE29TB1234567890123456"
+            },
+            "documentDate": "2026-04-01T00:00:00+04:00",
+            "exchangeRate": "1.0000",
+            "additionalInformation": "TBC Bank TBCBGE22 GE29TB1234567890123456 Payment for services",
+            "opCode": "GEL_TRANSFER",
+            "partnerAccountInfo": {
+                "accountIban": "GE61BG0000000543210987",
+                "bankCode": "BAGAGE22",
+                "bankName": "Bank of Georgia",
+                "treasuryCode": "02020202020",
+                "partnerName": "Jane Smith",
+                "docTypeId": null,
+                "personalNumber": "02020202020",
+                "documentNumber": "AB123456",
+                "taxCode": null
+            },
+            "intermediaryBankCode": null,
+            "intermediaryBankName": null,
+            "statusCode": 0,
+            "date": "2026-04-01T00:00:00+04:00",
+            "parentExternalPaymentId": 0,
+            "transactionReference": "REF-2026-78452136",
+            "additionalDescription": "Invoice #INV-2026-0042",
+            "documentNumber": "ORD-2026-0042",
+            "chargeDetail": "SHA",
+            "taxpayerCode": "01010101010",
+            "taxpayerName": "John Doe",
+            "transactionType": 30
+        }
+    ],
+    "pager": [
+        {
+            "pageIndex": 0,
+            "pageSize": 700
+        }
+    ],
+    "total": 1
+}

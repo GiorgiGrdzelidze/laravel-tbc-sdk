@@ -1,0 +1,7 @@
+{
+    "type": "/error-codes#SystemError",
+    "title": "GENERAL_ERROR",
+    "status": 500,
+    "code": "SystemError",
+    "traceId": "00-0af7651916cd43dd8448eb211c80319c-b7ad6b7169203331-01"
+}

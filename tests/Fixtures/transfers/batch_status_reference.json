@@ -1,0 +1,23 @@
+{
+    "status": "Finished with errors",
+    "batchTransferData": [
+        {
+            "position": 1,
+            "transferId": "502341",
+            "transferStatus": "Completed",
+            "errorDetailEN": "",
+            "errorDetailGE": "",
+            "failureReasonEn": "",
+            "failureReasonGe": ""
+        },
+        {
+            "position": 2,
+            "transferId": "502342",
+            "transferStatus": "Failed",
+            "errorDetailEN": "Insufficient funds",
+            "errorDetailGE": "არასაკმარისი თანხა",
+            "failureReasonEn": "",
+            "failureReasonGe": ""
+        }
+    ]
+}

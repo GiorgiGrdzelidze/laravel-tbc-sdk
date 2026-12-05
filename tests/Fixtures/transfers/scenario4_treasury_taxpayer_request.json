@@ -1,0 +1,23 @@
+{
+    "singleTransferOrders": [
+        {
+            "transferType": "TreasuryTransfer",
+            "transferExternalId": "12345",
+            "documentNumber": 10001,
+            "position": 1,
+            "debitAccount": {
+                "accountNumber": "GE29TB7777777777777777",
+                "accountCurrencyCode": "GEL"
+            },
+            "amount": {
+                "amount": 1,
+                "currency": "GEL"
+            },
+            "description": "Treasury payment",
+            "additionalDescription": "Test treasury transfer",
+            "taxpayerCode": "123456789",
+            "taxpayerName": "Name Surname",
+            "treasuryCode": "101001000"
+        }
+    ]
+}

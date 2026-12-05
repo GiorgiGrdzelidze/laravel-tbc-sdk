@@ -1,0 +1,8 @@
+{
+    "type": "/error-codes#ObjectNotFound",
+    "title": "MOVEMENT_NOT_FOUND",
+    "status": 404,
+    "detail": "Movement: 4567 not found",
+    "code": "ObjectNotFound",
+    "traceId": "00-c7f937267122511da9f957a07aaa073d-119102c763e54cca-01"
+}

@@ -1,0 +1,12 @@
+{
+    "type": "/error-codes#ValidationError",
+    "title": "One or more validation errors occurred",
+    "status": 400,
+    "code": "ValidationError",
+    "traceId": "00-14ac6f716b8434f1a762605547973c3b-077ad92eb2c93df4-01",
+    "errors": {
+        "SingleTransferOrders[0].CreditAccount.AccountNumber": [
+            "'Account Number' is not in the correct format."
+        ]
+    }
+}

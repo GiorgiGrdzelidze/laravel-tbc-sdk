@@ -1,0 +1,60 @@
+{
+    "batchTransferExternalId": "12345",
+    "batchName": "Name",
+    "debitAccount": {
+        "accountNumber": "GE29TB7777777777777777",
+        "accountCurrencyCode": "GEL"
+    },
+    "transferOrders": [
+        {
+            "transferType": "TransferWithinBank",
+            "documentNumber": 1,
+            "position": 1,
+            "amount": {
+                "amount": 1,
+                "currency": "GEL"
+            },
+            "description": "transfer within bank",
+            "additionalDescription": "string",
+            "beneficiaryName": "Name",
+            "creditAccount": {
+                "accountNumber": "GE44TB0600051509630891",
+                "accountCurrencyCode": "GEL"
+            }
+        },
+        {
+            "transferType": "TransferToOwnAccount",
+            "documentNumber": 2,
+            "position": 2,
+            "amount": {
+                "amount": 2,
+                "currency": "GEL"
+            },
+            "description": "transfer to own account",
+            "additionalDescription": "string",
+            "creditAccount": {
+                "accountNumber": "GE41TB7849963286076183",
+                "accountCurrencyCode": "GEL"
+            }
+        },
+        {
+            "transferType": "TransferToOtherBankNationalCurrency",
+            "documentNumber": 3,
+            "position": 3,
+            "amount": {
+                "amount": 30,
+                "currency": "GEL"
+            },
+            "description": "transfer to other bank",
+            "additionalDescription": "string",
+            "beneficiaryName": "Other Bank Beneficiary",
+            "beneficiaryTaxCode": "123456789",
+            "beneficiaryBankCode": "TB",
+            "beneficiaryBankName": "TBC Bank",
+            "creditAccount": {
+                "accountNumber": "GE90BG0000000589021505",
+                "accountCurrencyCode": "GEL"
+            }
+        }
+    ]
+}

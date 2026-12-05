@@ -1,0 +1,24 @@
+{
+    "singleTransferOrders": [
+        {
+            "transferType": "TransferToOwnAccount",
+            "transferExternalId": "12345",
+            "documentNumber": 10001,
+            "position": 1,
+            "debitAccount": {
+                "accountNumber": "GE29TB7777777777777777",
+                "accountCurrencyCode": "GEL"
+            },
+            "amount": {
+                "amount": 3.45,
+                "currency": "GEL"
+            },
+            "description": "Own account transfer",
+            "additionalDescription": "Test transfer",
+            "creditAccount": {
+                "accountNumber": "GE29TB9999999999999999",
+                "accountCurrencyCode": "GEL"
+            }
+        }
+    ]
+}

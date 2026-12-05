@@ -1,0 +1,8 @@
+{
+    "type": "/error-codes#VALIDATION_ERROR",
+    "title": "Debit account GE12TB7189885380696500 is not assigned to you! Kindly contact the bank.",
+    "status": 400,
+    "detail": "Debit account GE12TB7189885380696500 is not assigned to you! Kindly contact the bank.",
+    "code": "VALIDATION_ERROR",
+    "traceId": "00-7f76f3423dc59f2c4f013b62f7393eba-94aa7c830e5b537c-01"
+}

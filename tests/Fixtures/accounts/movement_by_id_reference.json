@@ -1,0 +1,14 @@
+{
+    "transaction": {
+        "movementId": "000078452136.1",
+        "paymentId": "REF-2026-78452136",
+        "externalPaymentId": "78452136",
+        "amount": 250,
+        "currency": "GEL",
+        "purpose": "Payment for services",
+        "isDebit": true,
+        "statusCode": 0,
+        "date": "2026-04-01T00:00:00+04:00",
+        "transactionType": 30
+    }
+}

@@ -1,0 +1,66 @@
+{
+    "singleTransferOrders": [
+        {
+            "transferType": "TransferWithinBank",
+            "transferExternalId": "269011",
+            "documentNumber": 10001,
+            "position": 1,
+            "debitAccount": {
+                "accountNumber": "GE29TB7777777777777777",
+                "accountCurrencyCode": "GEL"
+            },
+            "amount": {
+                "amount": 10,
+                "currency": "GEL"
+            },
+            "description": "Transfer Within Bank",
+            "additionalDescription": "Test transfer",
+            "creditAccount": {
+                "accountNumber": "GE29TB9999999999999999",
+                "accountCurrencyCode": "GEL"
+            }
+        },
+        {
+            "transferType": "TransferToOwnAccount",
+            "transferExternalId": "606905",
+            "documentNumber": 10001,
+            "position": 2,
+            "debitAccount": {
+                "accountNumber": "GE29TB7777777777777777",
+                "accountCurrencyCode": "GEL"
+            },
+            "amount": {
+                "amount": 20,
+                "currency": "GEL"
+            },
+            "description": "Transfer To Own Account",
+            "additionalDescription": "Test transfer",
+            "creditAccount": {
+                "accountNumber": "GE29TB9999999999999999",
+                "accountCurrencyCode": "GEL"
+            }
+        },
+        {
+            "transferType": "TransferToOtherBankNationalCurrency",
+            "documentNumber": 10002,
+            "position": 3,
+            "debitAccount": {
+                "accountNumber": "GE29TB7777777777777777",
+                "accountCurrencyCode": "GEL"
+            },
+            "amount": {
+                "amount": 30,
+                "currency": "GEL"
+            },
+            "description": "National currency transfer",
+            "additionalDescription": "Test transfer to other bank",
+            "creditAccount": {
+                "accountNumber": "GE29TB9999999999999999",
+                "accountCurrencyCode": "GEL"
+            },
+            "beneficiaryName": "Test Beneficiary",
+            "beneficiaryTaxCode": "12345678901",
+            "transferExternalId": "209511"
+        }
+    ]
+}

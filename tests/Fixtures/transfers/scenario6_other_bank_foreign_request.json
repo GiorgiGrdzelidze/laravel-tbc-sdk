@@ -1,0 +1,31 @@
+{
+    "singleTransferOrders": [
+        {
+            "transferType": "TransferToOtherBankForeignCurrency",
+            "transferExternalId": "12345",
+            "debitAccount": {
+                "accountNumber": "GE29TB7777777777777777",
+                "accountCurrencyCode": "EUR"
+            },
+            "documentNumber": 0,
+            "amount": {
+                "amount": 1,
+                "currency": "EUR"
+            },
+            "position": 1,
+            "description": "Test transfer",
+            "additionalDescription": "Postman test",
+            "creditAccount": {
+                "accountNumber": "CZ6508000000192000145399",
+                "accountCurrencyCode": "EUR"
+            },
+            "beneficiaryName": "Beneficiary Name",
+            "beneficiaryAddress": "Beneficiary Address",
+            "beneficiaryBankCode": "0800",
+            "beneficiaryBankName": "Czech Bank",
+            "intermediaryBankCode": "string",
+            "intermediaryBankName": "string",
+            "chargeDetails": "SHA"
+        }
+    ]
+}

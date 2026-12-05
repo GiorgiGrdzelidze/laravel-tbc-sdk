@@ -1,0 +1,16 @@
+{
+    "succeeded": [
+        {
+            "position": 1,
+            "id": 184729
+        }
+    ],
+    "failed": [
+        {
+            "position": 2,
+            "errors": [
+                "'Amount' must not be empty."
+            ]
+        }
+    ]
+}
