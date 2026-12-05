@@ -6,7 +6,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [0.1.0] - Unreleased
 
-First release, built against TBC's Business Integration Services documentation as published in December 2026. Not yet checked against the live API.
+First release, built against TBC's Business Integration Services documentation as published in December 2026. The accounts part (token, balance, movements, statement) was run against the production API in December 2026; the transfers part is checked against the documentation's examples only.
 
 ### Added
 - **Authentication**: OAuth2 client credentials (`POST /oauth/token`, HTTP Basic, form body) with one token per scope (`bab_accounts`, `bab_transfers`), kept in memory and in the Laravel cache until shortly before `expires_in`; the cache key includes the token URL, client ID and scope. A token request that fails in transit is tried once more. Token endpoint errors (`{error, error_description}`) raise `TbcAuthenticationException`; a transit failure is its `TbcConnectionException` cause. A token cache store that fails raises `TbcConfigurationException`.

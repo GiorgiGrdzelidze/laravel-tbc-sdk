@@ -12,7 +12,7 @@ A Laravel SDK for **TBC Bank Business Integration Services (BIS)**: account move
 - **Nothing made up.** An answer that is not a JSON object, or lacks a field the result needs, is an error, not a balance of 0 or an empty list.
 - **Typed errors** for every error TBC documents, with the trace id to quote to TBC support.
 - **Checked before sending.** Every documented transfer rule is validated locally, and all broken rules are reported together.
-- **Tested against TBC's own examples.** Every documented sandbox scenario is rebuilt with the SDK and compared with the documentation: account URLs character for character, transfer bodies field for field. No test calls TBC.
+- **Tested against TBC's own examples.** Every documented sandbox scenario is rebuilt with the SDK and compared with the documentation: account URLs character for character, transfer bodies field for field. No test calls TBC. The accounts part was also run against the live API: see [what has been checked](#what-has-been-checked-against-the-live-api).
 
 TBC's API documentation: [developers.tbcbank.ge](https://developers.tbcbank.ge/docs/bis-overview).
 
@@ -51,6 +51,19 @@ TBC's API documentation: [developers.tbcbank.ge](https://developers.tbcbank.ge/d
 | Transfers | `POST /bab/v1/transfers/batch` | `transfers()->batch()->import()` |
 | Transfers | `GET /bab/v1/transfers/batch/{batchId}/status` | `transfers()->batch()->status()` |
 | Transfers | `GET /bab/v1/transfers/batch/{batchTransferExternalId}` | `transfers()->batch()->findId()` |
+
+### What has been checked against the live API
+
+The accounts part was run against TBC's production API in December 2026, with an integration that has the statement permission only:
+
+- the token request, the balance, a page of movements, the stream over several pages, one movement by its id, the statement summary and `lastMovementTimestamp` all answer as documented;
+- over five years of one account, month by month, the debit and credit sums of the movements equal the statement's `debitSum` and `creditSum`, and every month's closing balance is the next month's opening balance;
+- the pager arrives as an array holding one object;
+- amounts arrive with one, two or four decimal places (`71.4`, `10010.0`, `5003.6600`), which is why the SDK keeps them as the bank wrote them;
+- a period of a whole year is accepted in one request;
+- for periods older than about five years the list of movements came back empty while the statement summary still answered with balances and sums. TBC does not document this limit, so treat an empty old period as "not available through the API", not as "nothing happened".
+
+The transfers part has not been run against the live API or the sandbox yet. It is built and tested against the request and response examples in TBC's documentation only; try it in the sandbox with your own integration before sending real orders.
 
 ## Requirements
 
